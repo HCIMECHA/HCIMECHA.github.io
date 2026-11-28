@@ -1,0 +1,17 @@
+# 사이트에서 쓰지 않는 파일: 로컬에는 남기고 GitHub 에는 올리지 않음
+assets/projects/flexible tactile sensor/
+assets/projects/kinesthetic feedback/
+assets/projects/imgroot/
+assets/projects/helptic_whc25/
+assets/projects/3dshape_whc25/
+assets/projects/tactail_uist25/
+assets/projects/hapact/
+assets/projects/vibgrasp/
+assets/projects/layout/
+assets/projects/my-project/
+projects/my-project.html
+assets/pdf/
+
+# 논문 PDF: 저작권 확인 전까지 비공개 (content.js 에서 주석 처리됨)
+assets/vibgrasp25.pdf
+assets/whc25.pdf

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eunho Kim – HRI and Haptics</title>
+<meta name="description" content="Eunho Kim is a master’s student at the HCITech Lab, KAIST, working on human-robot interaction and haptics.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eunho Kim – HRI and Haptics">
+<meta property="og:description" content="Master’s student at the HCITech Lab, KAIST. Human-robot interaction and haptics.">
+<!-- 배포 후 공유 미리보기 이미지를 쓰려면 아래 줄의 주소를 실제 주소로 바꾸고 주석을 푸세요 -->
+<!-- <meta property="og:image" content="https://YOUR-DOMAIN/assets/photo.jpg"> -->
+<meta name="theme-color" content="#1a7f45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%80%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;1,400&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261127">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" style="stop-color:var(--leaf-a)"/>
+      <stop offset="1" style="stop-color:var(--leaf-b)"/>
+    </linearGradient>
+    <symbol id="clover" viewBox="-20 -20 40 52">
+      <path d="M0 3 C2 12 6 20 12 28" fill="none" stroke="var(--leaf-b)" stroke-width="2" stroke-linecap="round"/>
+      <g fill="url(#leafGrad)" stroke="var(--green-deep)" stroke-width=".7" stroke-linejoin="round">
+        <path id="leaf" d="M0 0 C-3 -3 -9 -6 -9 -12 C-9 -17 -3 -18 0 -13 C3 -18 9 -17 9 -12 C9 -6 3 -3 0 0Z"/>
+        <use href="#leaf" transform="rotate(90)"/>
+        <use href="#leaf" transform="rotate(180)"/>
+        <use href="#leaf" transform="rotate(270)"/>
+      </g>
+      <g stroke="var(--on-green)" stroke-opacity=".45" stroke-width=".7" stroke-linecap="round" fill="none">
+        <path d="M0 -3 V-11"/><path d="M0 3 V11"/><path d="M-3 0 H-11"/><path d="M3 0 H11"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#biography" aria-label="Eunho Kim, go to top">
+      <svg aria-hidden="true"><use href="#clover"/></svg>
+      Eunho Kim
+    </a>
+    <nav class="menu" aria-label="Sections" id="menu"></nav>
+  </div>
+</header>
+
+<!-- HOME -->
+<main class="layout" id="homeView">
+  <aside class="card intro" id="intro" aria-label="About Eunho Kim">
+    <!-- pixel-art stage: a robot arm and a human hand pass the clover back and forth (drawn by script) -->
+    <div class="stagewrap">
+      <canvas class="emblem" id="stage" width="169" height="59" role="img" aria-label="Pixel-art animation: a robot arm and a human hand pass a four-leaf clover back and forth"></canvas>
+      <button type="button" class="clover-hit" id="cloverHit" aria-label="Catch the four-leaf clover (opens a small game)" title="shh, it’s shy"></button>
+      <span class="whisper" id="whisper" aria-hidden="true"></span>
+      <button type="button" class="peek" id="peek" hidden><span class="av" aria-hidden="true"></span><span>psst… that clover is lucky.</span></button>
+    </div>
+    <div class="intro-body">
+      <div class="who">
+        <div class="photo"><img alt="Portrait of Eunho Kim" src="assets/photo.jpg"></div>
+        <div>
+          <h1>Eunho Kim</h1>
+          <p class="state">M.S. student at the HCITech Lab, Graduate School of Culture Technology, KAIST</p>
+        </div>
+      </div>
+      <h2>Research interests</h2>
+      <ul class="chips" id="chips"></ul>
+      <h2>Sites</h2>
+      <ul class="sites" id="sites"></ul>
+      <a class="mail" id="mail" href="#"></a>
+    </div>
+  </aside>
+
+  <div class="stack" id="stack">
+    <section class="card" id="biography" aria-labelledby="t-biography">
+      <h2 class="sec-title" id="t-biography"><svg aria-hidden="true"><use href="#clover"/></svg>Biography</h2>
+      <div class="bio">
+        <p>Hi! I am Eunho Kim, a master’s student under the supervision of Prof. <a href="#" id="advisor">Sang Ho Yoon</a> in the HCITech Lab (Human-Centered Interactive Technologies Laboratory) at the Graduate School of Culture Technology, KAIST.</p>
+        <p>My research interests lie at the intersection of <strong>Human-Robot Interaction (HRI) and Haptics</strong>, where I explore embodied interfaces that enhance interaction for communication to support daily life.</p>
+        <p>I aim to design intuitive systems that not only improve <strong>human perception and communication</strong> but also foster deeper <strong>emotional connections</strong>, especially in immersive and personalized contexts.</p>
+      </div>
+      <div class="touch"><strong>Let’s keep in touch:</strong> <a id="mail2" href="#"></a><br>If you have any questions, ideas, or just want to say hi, I’d love to hear from you.</div>
+    </section>
+    <!-- remaining sections are rendered from the data below, in CV order -->
+  </div>
+</main>
+
+<div id="huntHost" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<footer>
+  <svg aria-hidden="true"><use href="#clover"/></svg>
+  <span>© 2026 Eunho Kim</span>
+  <span>A clover is being passed around <a href="#biography" id="footerLure">up there</a>. Catch it if you can.</span>
+  <a href="https://sites.google.com/view/eunhokim" target="_blank" rel="noopener">Previous site</a>
+</footer>
+
+<script src="content.js?v=20261127"></script>
+<script src="common.js?v=20261127"></script>
+<script src="stage.js?v=20261127"></script>
+<script src="app.js?v=20261127"></script>
+</body>
+</html>
