@@ -3,7 +3,8 @@
 이 사이트는 빌드 과정이 없는 정적 사이트(HTML·CSS·JS)라서 **폴더를 그대로 올리면 바로 동작**합니다.
 무료이고 `git push` 만 하면 자동 반영되는 **GitHub Pages** 를 기준으로 정리했습니다.
 
-- 예상 주소: `https://ho942.github.io` (GitHub 계정이 `ho942` 일 때)
+- **현재 공개 주소: https://hcimecha.github.io** (저장소 `HCIMECHA/HCIMECHA.github.io`, 2026-11-28 공개). 아래 예시의 `ho942` 는 `HCIMECHA` 로 읽으세요.
+- 다음 주 `.com` 도메인 연결 예정 → 7번 참고. 연결 후 `index.html` 의 `og:image` 주석을 새 도메인으로 풀기
 - 전체 용량: 약 44MB (GitHub 파일당 한도 100MB, Pages 사이트 권장 한도 1GB 이내라 문제없음)
 
 ---
